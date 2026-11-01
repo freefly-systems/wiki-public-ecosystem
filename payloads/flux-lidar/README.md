@@ -2,17 +2,17 @@
 description: Start mapping with the most efficient LiDAR!
 ---
 
-# Flux Lidar
+# Flux Lidar Payload
 
 |                    |                                                |
 | ------------------ | ---------------------------------------------- |
 | **Description**    | Survey-grade LiDAR for 3D mapping applications |
-| **Compatibility**  | <p>Astro ✅ </p><p>Alta X Gen2 ✅</p>            |
+| **Compatibility**  | <p>Astro ✅</p><p>Alta X Gen2 ✅</p>             |
 | **Weight**         | 663–715g (varies by variant)                   |
 | **NDAA Compliant** | Flux O1 only                                   |
 | **Offered By**     | Freefly                                        |
 
-{% embed url="https://youtu.be/KRkV6jrTR6A?si=r6GsiY2ti0QIhijo" %}
+{% embed url="https://youtu.be/F4HQvzaE8Fs" %}
 
 Flux is a LiDAR payload designed for seamless integration with Astro. Setup and data capture with Flux is quick and simple, and lidar scans can be processed super fast in the field to ensure you captured the data you need.
 
