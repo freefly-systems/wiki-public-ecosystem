@@ -163,6 +163,7 @@
     * [Advanced Vehicle Setup](software/auterion-mission-control/amc-vehicle-setup/advanced-vehicle-setup.md)
     * [Parameters](software/auterion-mission-control/amc-vehicle-setup/parameters.md)
 * [Freefly Flux App](software/freefly-flow.md)
+* [Flight Camp](software/flight-camp.md)
 * [ESRI ArcGIS Flight Site Scan](software/esri-arcgis-flight-site-scan.md)
 
 ## Accessories

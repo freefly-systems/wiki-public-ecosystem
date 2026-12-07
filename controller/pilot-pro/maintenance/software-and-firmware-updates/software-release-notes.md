@@ -4,6 +4,33 @@
 
 <details>
 
+<summary>Pilot Pro Software Bundle v2.9.3</summary>
+
+* **Summary:** Radio power for practice with the sticks in Flight Camp, and a launch button for Freefly Flux
+* **Release Date**: November 2026
+* **Versions in this package**:
+  * Pilot Pro Firmware: v2.3.0
+  * Pilot Pro App: v2.9.3
+
+**Required User Actions**
+
+* Update Pilot Pro firmware to v2.3.0 to use Radio power. Turn any aircraft off before updating.
+
+**Notes**
+
+* **New:** Radio power. In **Controller Settings**, tap the **Radio power** switch, then **Disable Radio Power**. The controller restarts, which takes about 15 seconds, and its radio stays off, so no aircraft can link. The sticks and buttons still reach the tablet, for example for [Flight Camp](../../../../software/flight-camp.md). The controller's screen reads RADIO OFF, and the **Status** page shows RADIO POWER: DISABLED: RADIO OFF. Enable it the same way before flying a real aircraft. The setting is kept when the controller is powered off.
+* **Safety:** The controller keeps its radio on while an aircraft is linked, so turn any aircraft off first. Turning the radio back on is always allowed.
+* **New:** Freefly Flux launch. In **App Settings**, set **Launch Button** to **FLUX + AMC**, then tap **LAUNCH FLUX** on the status panel to open Flux and AMC side by side, with Flux on the left. The status panel also shows a Flux connection row. If AMC is not installed, Flux opens on its own.
+* **Improvement:** Controller settings show correctly after a controller firmware update, with no app restart.
+* **New (Integrators):** Other apps can open the Radio power screen with the action `com.freeflysystems.pilotproapp.action.RADIO_POWER`. The change always needs the pilot's tap on that screen. The Pilot Pro data interface (version 3) also reports whether the controller is connected and its radio power state.
+* **Known issue:** After some Radio power changes, the controller pauses its updates to the app for 5 to 7 seconds. The change is already done by then, and the app recovers on its own.
+
+</details>
+
+## Previous Versions
+
+<details>
+
 <summary>Pilot Pro Software Bundle v2.8.6</summary>
 
 * **Summary:** RTK and NTRIP improvements, Doodle radio firmware 2.0 update, and tablet volume management
@@ -25,8 +52,6 @@
   * **Improvement:** Doodle 2.0 includes bug fixes and improved resilience in heavy RF interference.
 
 </details>
-
-## Previous Versions
 
 <details>
 
