@@ -1,13 +1,13 @@
-# Flux Software
+# Flux Firmware
 
 ## Latest Versions
 
-| Item                        | Latest Version | How to Update                                                                                                                                     |
-| --------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Flux Firmware               | 1.4.1          | [Download](#flux-firmware-release-notes) the file and [update from the USB drive](#updating-flux-firmware)                                        |
-| Flux Mobile App (Pilot Pro) | 0.5.3          | Check the ["updates"](../../../controller/pilot-pro/maintenance/software-and-firmware-updates/README.md#app-updates) section in the Freefly Updater |
-| Freefly Flow (iPad)         | App Store      | [App Store](https://apps.apple.com/us/app/freefly-flow/id1522046404?platform=ipad)                                                                |
-| Flux Desktop App            | Beta           | [\[Beta\] Flux Desktop App](../beta-flux-desktop-app.md)                                                                                          |
+| Item                        | Latest Version | How to Update                                                                                                                              |
+| --------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Flux Firmware               | 2.0.30         | [Download](flux-software.md#flux-firmware-release-notes) the file and [update from the USB drive](flux-software.md#updating-flux-firmware) |
+| Flux Mobile App (Pilot Pro) | 0.5.3          | Check the ["updates"](../../../controller/pilot-pro/maintenance/software-and-firmware-updates/#app-updates) section in the Freefly Updater |
+| Freefly Flux (iPad)         | App Store      | [App Store](https://apps.apple.com/us/app/freefly-flux/id6774787817?platform=ipad)                                                         |
+| Flux Desktop App            | 0.63           | [Flux Desktop App](../processing-scans/beta-flux-desktop-app-1.md)                                                                         |
 
 {% hint style="info" %}
 The Flux Mobile App requires Flux Firmware v1.4.1 or later.
@@ -17,7 +17,28 @@ The Flux Mobile App requires Flux Firmware v1.4.1 or later.
 
 ### Current Version
 
-<a href="https://freeflyeng.s3.us-west-2.amazonaws.com/_SoftwareReleases/flux-update-flux-te0821-rev-b-v1.4.1.0-uee2c8c31-b120-g457cad15.swu" class="button primary">DOWNLOAD v1.4.1</a>
+<details>
+
+<summary><strong>Flux Firmware v2.0.30</strong></summary>
+
+{% file src="../../../.gitbook/assets/flux-update-flux-te0821-rev-b-v2.0.30.0-uee2c8c31-fe39573eb-b146-g5fcaf443.swu" %}
+
+* **New:** Enables the camera on Flux for colorization
+
+{% hint style="warning" %}
+Flux units shipped before November 2026 will need to be calibrated to enable colorization. We highly recommend sending in the unit to us for a free calibration, but if you cannot send in the unit, you can follow the steps on the [Colorization calibration page](colorization-calibration.md)
+{% endhint %}
+
+* **New:** Flux auto-starts and stops recording on takeoff and landing
+* **New:** Standby mode for Ouster units to reduce the temperature when not flying
+* **Improvement:** Mavlink data from the aircraft is logged in fluxscan files for debugging
+* **Improvement:** Aircraft type is logged and autodetected in scans
+* **Improvement:** Increased solve robustness
+* **Fix:** Resolved an issue where sometimes the lidar or IMU can stop recording
+
+</details>
+
+### Previous Versions
 
 <details>
 
@@ -27,9 +48,9 @@ The Flux Mobile App requires Flux Firmware v1.4.1 or later.
 * **Fix:** Scan files are now dated from GPS time, so they no longer show up as created in 2024.
 * **Improvement:** SBAS is removed from the GNSS configuration, so a mid-flight SBAS shift no longer affects processing.
 
-</details>
+{% file src="../../../.gitbook/assets/flux-update-flux-te0821-rev-b-v1.4.1.0-uee2c8c31-b120-g457cad15.swu" %}
 
-### Previous Versions
+</details>
 
 <details>
 
@@ -85,7 +106,7 @@ The Flux Mobile App requires Flux Firmware v1.4.1 or later.
 
 * In the **Flux Mobile App** on the Pilot Pro, the firmware version is listed under **SYSTEM** next to **FW**.
 * In the **Freefly Flow** app on an iPad connected to the Pilot Pro.
-* On the Flux web page (see [Troubleshooting](#troubleshooting-the-flux-web-page) below).
+* On the Flux web page (see [Troubleshooting](flux-software.md#troubleshooting-the-flux-web-page) below).
 
 ## Updating Flux Firmware
 

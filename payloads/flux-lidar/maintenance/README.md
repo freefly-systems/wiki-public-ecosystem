@@ -2,7 +2,19 @@
 description: Everything you need to know to maintain a safe and functional LiDAR sensor
 ---
 
-# Maintenance
+# Firmware and Maintenance
+
+Flux firmware can be managed/upgraded here:&#x20;
+
+{% content-ref url="flux-software.md" %}
+[flux-software.md](flux-software.md)
+{% endcontent-ref %}
+
+Older Flux units can be updated to enable colorization here:&#x20;
+
+{% content-ref url="colorization-calibration.md" %}
+[colorization-calibration.md](colorization-calibration.md)
+{% endcontent-ref %}
 
 ## Sensor Cleaning
 
