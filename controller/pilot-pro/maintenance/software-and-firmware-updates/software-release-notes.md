@@ -24,6 +24,7 @@
 * **Improvement:** Controller settings show correctly after a controller firmware update, with no app restart.
 * **New (Integrators):** Other apps can open the Radio power screen with the action `com.freeflysystems.pilotproapp.action.RADIO_POWER`. The change always needs the pilot's tap on that screen. The Pilot Pro data interface (version 3) also reports whether the controller is connected and its radio power state.
   * **Known issue:** After some Radio power changes, the controller pauses its updates to the app for 5 to 7 seconds. The change is already done by then, and the app recovers on its own.
+  * **Known issue:** If an imported app configuration sets its own launch button, the status panel shows LAUNCH AMC after updating from an earlier version. In **App Settings**, set **Launch Button** to **CUSTOM** to bring it back.
 
 </details>
 
